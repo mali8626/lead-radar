@@ -1,6 +1,22 @@
 {
  "leads": [
   {
+   "id": "c475ebc83784676f",
+   "source": "We Work Remotely (Marketing)",
+   "kind": "jobboard",
+   "title": "TraceAir: Content Marketing Specialist",
+   "url": "https://weworkremotely.com/remote-jobs/traceair-content-marketing-specialist",
+   "author": "",
+   "posted": "2026-11-30T08:20:42+00:00",
+   "score": 68,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-01T11:41:50.678820+00:00",
+   "ai_reason": "Hiring for a Content Marketing Specialist requiring a strong foundation in SEO.",
+   "snippet": "Headquarters: Miami, Florida, United States URL: https://traceair.net Location: Remote (US). Eastern Time Zone required; Florida / Southeast is a plus. About TraceAir TraceAir is a construction SaaS startup that provides data analytics to construction teams to help them better manage their job sites. We currently work with top land developers, home builders, contractors, and engineers across the US and Canada. This is a great chance to work with a fast growing Series B company. What We Do Today our software guides sitework, so our clients can build on schedule and within budget. Every day acro"
+  },
+  {
    "id": "f80561901b677116",
    "source": "Google Alert 1",
    "kind": "social",
