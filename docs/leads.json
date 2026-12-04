@@ -1,6 +1,136 @@
 {
  "leads": [
   {
+   "id": "7b0f0137191784cc",
+   "source": "Google Alert 4",
+   "kind": "social",
+   "title": "Krishna Joshi's Post - LinkedIn",
+   "url": "https://www.linkedin.com/posts/krishna-joshi-99a4b2167_were-hiring-freelance-seo-expert-seo-activity-7534194042134405121-LkGj",
+   "author": "",
+   "posted": "2026-12-04T15:34:21+00:00",
+   "score": 90,
+   "keywords": [
+    "seo expert",
+    "aeo"
+   ],
+   "found": "2026-12-04T23:29:24.890711+00:00",
+   "ai_reason": "Directly hiring a freelance expert for SEO, AEO, and GEO.",
+   "snippet": "We're Hiring : Freelance SEO Expert (SEO + AEO + GEO) We're looking for an experienced freelance SEO expert to boost our visibility across ..."
+  },
+  {
+   "id": "080df07df5b885ce",
+   "source": "Google Alert 2",
+   "kind": "social",
+   "title": "Looking for an Seo Expert for an Authority Site | BlackHatWorld",
+   "url": "https://www.blackhatworld.com/seo/looking-for-an-seo-expert-for-an-authority-site.1863452/",
+   "author": "",
+   "posted": "2026-12-04T12:47:20+00:00",
+   "score": 87,
+   "keywords": [
+    "seo expert",
+    "looking to hire"
+   ],
+   "found": "2026-12-04T23:29:24.890711+00:00",
+   "ai_reason": "Client explicitly looking to hire an SEO expert for an authority site.",
+   "snippet": "What is the title of your thread? Looking for an Seo Expert for an Authority Site What kind of freelancer and/or service are you looking to hire?"
+  },
+  {
+   "id": "772e32aa69970234",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Search Discoverability Specialist (SEO/ AEO ) at Nvision Solutions, Inc. in Moncton, Nb",
+   "url": "https://ca.jobrapido.com/jobpreview/848074966212542464",
+   "author": "",
+   "posted": "2026-12-04T08:20:22+00:00",
+   "score": 85,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-04T23:29:24.890711+00:00",
+   "ai_reason": "Company is actively hiring for an SEO and AEO specialist role.",
+   "snippet": "Nvision Solutions, Inc. is hiring Search Discoverability Specialist ... NVISION is looking for a Search Discoverability Specialist (SEO/ AEO ) to ..."
+  },
+  {
+   "id": "cb74d921b2ec87ff",
+   "source": "We Work Remotely (Marketing)",
+   "kind": "jobboard",
+   "title": "Grouse Software Labs Inc: Part Time: Growth & Marketing Manager",
+   "url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-1",
+   "author": "",
+   "posted": "2026-12-02T22:00:42+00:00",
+   "score": 43,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-04T23:29:24.890711+00:00",
+   "ai_reason": "Hiring a part-time growth marketer; includes landing pages and marketing experiments, low WP/SEO focus.",
+   "snippet": "Headquarters: Vancouver, Canada URL: https://www.smsreminder.app About The Role We build simple scheduling and appointment reminder tools that help small businesses run their business smoothly and keep their schedules optimized. We’re hiring a part-time, as-needed Growth & Marketing Manager to own projects across digital marketing activities, reporting, lightweight product coordination, and customer support. You’ll be our Swiss-army teammate—comfortable switching between running growth experiments, shipping a landing page tweak, and answering a tricky support thread. Engagement : Part-time, ho"
+  },
+  {
+   "id": "d7544784fa367113",
+   "source": "We Work Remotely (Marketing)",
+   "kind": "jobboard",
+   "title": "National Fire Protection Association: Senior Manager, Content Marketing",
+   "url": "https://weworkremotely.com/remote-jobs/national-fire-protection-association-senior-manager-content-marketing",
+   "author": "",
+   "posted": "2026-12-02T01:20:32+00:00",
+   "score": 67,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-04T23:29:24.890711+00:00",
+   "ai_reason": "Full-time hiring post requiring SEO/AEO/GEO-optimized content strategy and oversight.",
+   "snippet": "Headquarters: United States URL: http://www.nfpa.org Description The National Fire Protection Association’s mission is to help save lives and reduce loss with information, knowledge and passion. Established in 1896, we are dedicated to the elimination of death, injury, property and economic loss due to fire, electrical and related hazards. The Association delivers information and knowledge through more than 300 consensus codes and standards, research, training, education, outreach and advocacy; and by partnering with others who share an interest in furthering the NFPA mission. The Senior Manag"
+  },
+  {
+   "id": "9fecd853472b6ed1",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Hiya - I'm looking for a freelance SEO/ AEO specialist to support the team 1-2 days per week ...",
+   "url": "https://www.linkedin.com/posts/kate-b-b3304a10_hiya-im-looking-for-a-freelance-seoaeo-activity-7534574664073785344-JLLY",
+   "author": "",
+   "posted": "2026-12-04T15:45:08+00:00",
+   "score": 85,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-04T23:29:24.890711+00:00",
+   "ai_reason": "Directly seeking to hire a freelance SEO and AEO specialist.",
+   "snippet": "Hiya - I'm looking for a freelance SEO/ AEO specialist to support the team 1-2 days per week, starting as soon as possible, to run for a few weeks."
+  },
+  {
+   "id": "f97192acecf6b820",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "I'm looking for a freelance SEO/ AEO specialist to support me at National Trust for 1-2 days per ...",
+   "url": "https://www.linkedin.com/posts/christopher-a-sharpe_im-looking-for-a-freelance-seoaeo-specialist-activity-7534593699738058752-vTw7",
+   "author": "",
+   "posted": "2026-12-04T14:50:37+00:00",
+   "score": 85,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-04T23:29:24.890711+00:00",
+   "ai_reason": "Client actively seeking a freelance SEO and AEO specialist for part-time contract work.",
+   "snippet": "I'm looking for a freelance SEO/ AEO specialist to support me at ... If need be, we can also give you a named person as opposed to working ..."
+  },
+  {
+   "id": "6ae441e58a1a8868",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "AI SEO & GEO Specialist | crackerJCK | Jobs by Workable",
+   "url": "https://jobs.workable.com/view/8Vx7yBqcWDX8djr5SKHaqf/remote-ai-seo-%26-geo-specialist-in-mexico-at-crackerjck?utm_source=twine.net",
+   "author": "",
+   "posted": "2026-12-04T07:06:42+00:00",
+   "score": 85,
+   "keywords": [
+    "ai seo"
+   ],
+   "found": "2026-12-04T23:29:24.890711+00:00",
+   "ai_reason": "Job posting actively seeking an SEO and GEO specialist.",
+   "snippet": "We're looking for an SEO & GEO Specialist to help crackerJCK show up ... Need Help?"
+  },
+  {
    "id": "c475ebc83784676f",
    "source": "We Work Remotely (Marketing)",
    "kind": "jobboard",
