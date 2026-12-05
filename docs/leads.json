@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "19425087e6785697",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Blacksmith Agency hiring SEO & AEO Strategist – AI-Driven Growth - Himalayas",
+   "url": "https://himalayas.app/companies/blacksmith-agency/jobs/seo-aeo-strategist-ai-driven-growth",
+   "author": "",
+   "posted": "2026-12-05T03:57:17+00:00",
+   "score": 92,
+   "keywords": [
+    "aeo",
+    "ai seo",
+    "seo specialist"
+   ],
+   "found": "2026-12-05T21:36:22.715145+00:00",
+   "ai_reason": "Job posting hiring an SEO & AEO strategist matching key service offerings.",
+   "snippet": "AI SEO Specialist . AI Search and SEO Specialist . AI Search Strategist. SEO AEO Specialist ... They need a partner who can not only design and develop ..."
+  },
+  {
    "id": "319c3822fb8bb75a",
    "source": "We Work Remotely (Marketing)",
    "kind": "jobboard",
