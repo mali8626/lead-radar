@@ -1,6 +1,23 @@
 {
  "leads": [
   {
+   "id": "63a36c71a5a39b02",
+   "source": "We Work Remotely (Marketing)",
+   "kind": "jobboard",
+   "title": "ProperExpression: Senior SEO Strategist",
+   "url": "https://weworkremotely.com/remote-jobs/properexpression-senior-seo-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "author": "",
+   "posted": "2026-12-14T18:20:21+00:00",
+   "score": 82,
+   "keywords": [
+    "aeo",
+    "generative engine"
+   ],
+   "found": "2026-12-16T07:58:33.799596+00:00",
+   "ai_reason": "Job offer hiring a Senior SEO Strategist specializing in technical SEO and AEO/AI-search.",
+   "snippet": "Headquarters: Worldwide Overview Do you want to become one of the best SEO operators in the world? Are you excited by the idea of working on sophisticated B2B and fintech brands, competing in high-stakes SERPs, and pushing beyond traditional SEO into AEO, AI Search, entity optimization, and the next evolution of discoverability? We’re looking for a Digital SEO Strategist who wants more than traffic. Someone who wants to master technical SEO, search intent modeling, structured data, content architecture, and AI-driven search strategy - and apply it to ambitious clients where the work actually m"
+  },
+  {
    "id": "97430b05d5c60629",
    "source": "Google Alert 1",
    "kind": "social",
