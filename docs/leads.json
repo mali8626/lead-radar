@@ -1,6 +1,105 @@
 {
  "leads": [
   {
+   "id": "0d676cc1d87ae340",
+   "source": "RemoteOK",
+   "kind": "jobboard",
+   "title": "Content Marketing Manager @ Salesloft",
+   "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
+   "author": "Salesloft",
+   "posted": "2026-12-15T01:00:23+00:00",
+   "score": 67,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-17T22:33:49.088075+00:00",
+   "ai_reason": "Full-time job hiring for content marketing covering traditional search and AI answer engines.",
+   "snippet": "Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive action for every team driving growth. Weâre building the industryâs first Predictive Revenue System, where humans and AI work together to make confident decisions based on real signals. Thousands of customers run on our platforms every day, which gives us revenue context: a view into what happens "
+  },
+  {
+   "id": "6f7c48723e25645e",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "iGaming AEO /GEO SEO Expert Needed | BlackHatWorld",
+   "url": "https://www.blackhatworld.com/seo/igaming-aeo-geo-seo-expert-needed.1865598/",
+   "author": "",
+   "posted": "2026-12-17T18:01:36+00:00",
+   "score": 87,
+   "keywords": [
+    "aeo",
+    "seo expert"
+   ],
+   "found": "2026-12-17T22:33:49.088075+00:00",
+   "ai_reason": "Client is actively seeking to hire an SEO expert specializing in AEO and GEO.",
+   "snippet": "... hire ? SEO Expert What ... I am looking for an experienced SEO expert for an iGaming website with a focus on AEO and GEO the main goal is to ..."
+  },
+  {
+   "id": "73979fcd29244d73",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Technical Content Writer and AEO Specialist (Independent Contractor) - Jobgether",
+   "url": "https://jobgether.com/offer/6b23ba1c29a150d7357906ed-technical-content-writer-and-aeo-specialist-remote-independent-contractor",
+   "author": "",
+   "posted": "2026-12-17T10:56:03+00:00",
+   "score": 83,
+   "keywords": [
+    "aeo",
+    "answer engine"
+   ],
+   "found": "2026-12-17T22:33:49.088075+00:00",
+   "ai_reason": "Hiring a remote independent contractor for AEO and AI-driven search optimization.",
+   "snippet": "ADDMORE Outsourcing Inc. is hiring a remote Technical Content Writer and AEO Specialist ( ... Answer Engine Optimization ( AEO ) and AI-driven ..."
+  },
+  {
+   "id": "95e789a5448ff2a8",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "AEO Specialist ( Answer Engine Optimization ) (Remote, Houston) - JobLeads",
+   "url": "https://www.jobleads.com/us/job/aeo-specialist-answer-engine-optimization-remote-houston--houston--ec8298c011f1f0b98c8cf236c03ed5a67",
+   "author": "",
+   "posted": "2026-12-16T19:55:53+00:00",
+   "score": 80,
+   "keywords": [
+    "aeo",
+    "answer engine"
+   ],
+   "found": "2026-12-17T22:33:49.088075+00:00",
+   "ai_reason": "Job posting actively hiring a remote AEO specialist directly matching your core service offerings.",
+   "snippet": "Blacksmith Agency LLC is hiring AEO Specialist ( Answer Engine Optimization ) (Remote, Houston) in Houston. Apply now with JobLeads!"
+  },
+  {
+   "id": "de112f4c82e4c2bf",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "SEO AEO GEO Specialist Job at Salt South Africa - • - Cape Town, ZA - Talent.com",
+   "url": "https://za.talent.com/view?id=650615495624304342",
+   "author": "",
+   "posted": "2026-12-17T01:42:25+00:00",
+   "score": 78,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-17T22:33:49.088075+00:00",
+   "ai_reason": "Job opening actively hiring an SEO, AEO, and GEO specialist.",
+   "snippet": "We are looking for an Intermediate SEO/ AEO /GEO Specialist to join a growing digital agency working with luxury travel and hospitality brands across ..."
+  },
+  {
+   "id": "5b664fb85beb9207",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Remote AEO Specialist — AI-First SEO Strategist | United States | JobLeads.com",
+   "url": "https://www.jobleads.com/us/job/remote-aeo-specialist-ai-first-seo-strategist--united-states--e09b94be7e109d3db7f7ae439c2e55389",
+   "author": "",
+   "posted": "2026-12-16T19:46:47+00:00",
+   "score": 82,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-17T22:33:49.088075+00:00",
+   "ai_reason": "Agency hiring remote AEO and technical SEO strategist.",
+   "snippet": "Blacksmith Agency LLC is hiring an AEO Specialist to own search for a portfolio of B2B and growing-brand clients. The role covers technical SEO, ..."
+  },
+  {
    "id": "63a36c71a5a39b02",
    "source": "We Work Remotely (Marketing)",
    "kind": "jobboard",
