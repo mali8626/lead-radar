@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "3ad5482fff8e1bd1",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Aurven hiring SEO / AEO / GEO Specialist Job in Noida - Glassdoor",
+   "url": "https://www.glassdoor.co.in/job-listing/jv?jl=1010357131540",
+   "author": "",
+   "posted": "2026-12-17T17:36:36+00:00",
+   "score": 85,
+   "keywords": [
+    "aeo",
+    "answer engine",
+    "generative engine"
+   ],
+   "found": "2026-12-18T18:48:52.842213+00:00",
+   "ai_reason": "Job posting actively seeking an SEO, AEO, and GEO specialist.",
+   "snippet": "Optimize content for Answer Engine Optimization ( AEO ), including featured snippets, FAQs and AI-generated answers. Implement Generative Engine ..."
+  },
+  {
    "id": "0d676cc1d87ae340",
    "source": "RemoteOK",
    "kind": "jobboard",
