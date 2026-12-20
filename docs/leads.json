@@ -1,6 +1,56 @@
 {
  "leads": [
   {
+   "id": "59820342099c896e",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "GEO Specialist | AI Search Optimization | SEO | AEO | Pune - Jobaaj",
+   "url": "https://www.jobaaj.com/job/shrikrishiv-marketing-geo-specialist-ai-search-optimization-seo-aeo-pune-pune-viman-nagar-3-to-6-years-1990120",
+   "author": "",
+   "posted": "2026-12-20T04:32:09+00:00",
+   "score": 85,
+   "keywords": [
+    "aeo",
+    "generative engine",
+    "answer engine"
+   ],
+   "found": "2026-12-20T18:54:38.082405+00:00",
+   "ai_reason": "Job posting hiring for a GEO, AEO, and AI search optimization specialist.",
+   "snippet": "Job Description. Hiring : GEO Specialist (AI, GEO & AEO ). Location ... Generative Engine Optimization (GEO) and Answer Engine Optimization ( AEO )."
+  },
+  {
+   "id": "ed12761f7f3282dd",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "AEO specialist at Virtustant",
+   "url": "https://jobs.virtustant.com/job-details/34316805-f47c-4740-b04c-fee96eda78c8",
+   "author": "",
+   "posted": "2026-12-19T20:51:04+00:00",
+   "score": 85,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-20T18:54:38.082405+00:00",
+   "ai_reason": "Hiring an AEO specialist, directly matching target AI-search services.",
+   "snippet": "Follow us for new remote roles, application tips and hiring updates. ... We are looking for an AEO specialist to join the team. You will help ..."
+  },
+  {
+   "id": "a2cf119c9ed13d85",
+   "source": "We Work Remotely (Marketing)",
+   "kind": "jobboard",
+   "title": "Grouse Software Labs Inc: Part Time: Growth & Marketing Manager",
+   "url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "author": "",
+   "posted": "2026-12-19T01:17:40+00:00",
+   "score": 50,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-20T18:54:38.082405+00:00",
+   "ai_reason": "Hiring a growth/marketing manager covering landing pages and general digital marketing.",
+   "snippet": "Headquarters: Vancouver, Canada URL: https://www.smsreminder.app About The Role We build simple scheduling and appointment reminder tools that help small businesses run their business smoothly and keep their schedules optimized. We’re hiring a part-time, as-needed Growth & Marketing Manager to own projects across digital marketing activities, reporting, lightweight product coordination, and customer support. You’ll be our Swiss-army teammate—comfortable switching between running growth experiments, shipping a landing page tweak, and answering a tricky support thread. Engagement : Part-time, ho"
+  },
+  {
    "id": "8e4c916619f1e109",
    "source": "Google Alert 1",
    "kind": "social",
