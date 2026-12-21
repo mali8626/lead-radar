@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:15:49.331527+00:00",
+ "updated": "2026-12-21T01:21:11.968118+00:00",
  "sources": {
   "Reddit": {
    "ok": false,
@@ -24,7 +24,7 @@
   },
   "Google Alerts": {
    "ok": true,
-   "count": 11
+   "count": 7
   }
  },
  "ai": true,
