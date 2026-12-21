@@ -1,6 +1,39 @@
 {
  "leads": [
   {
+   "id": "b5bb98d04bab777b",
+   "source": "Google Alert 3",
+   "kind": "social",
+   "title": "Figma to Elementor : Tools, Plugins, and Hiring Help - Facebook",
+   "url": "https://www.facebook.com/fb-answers/figma-to-elementor/",
+   "author": "",
+   "posted": "2026-12-21T05:24:25+00:00",
+   "score": 88,
+   "keywords": [
+    "elementor"
+   ],
+   "found": "2026-12-21T23:39:01.857274+00:00",
+   "ai_reason": "Client is actively looking to hire an Elementor WordPress specialist.",
+   "snippet": "Most plugins still need some manual tweaking in Elementor after the initial import. ... Looking for : Elementor WordPress Specialist I'm looking for ..."
+  },
+  {
+   "id": "d1b6aecb1a268074",
+   "source": "Google Alert 3",
+   "kind": "social",
+   "title": "Seeking an SEO expert for service industry with result-based experience - Facebook",
+   "url": "https://www.facebook.com/groups/enablersbysaqibazhar/posts/4711890589137758/",
+   "author": "",
+   "posted": "2026-12-21T09:56:58+00:00",
+   "score": 87,
+   "keywords": [
+    "seo expert",
+    "looking for seo"
+   ],
+   "found": "2026-12-21T23:39:01.857274+00:00",
+   "ai_reason": "Client is actively looking to hire an SEO expert for service industry work.",
+   "snippet": "Looking for seo person with experience in service industry. need result based seo ... Looking for Seo Expert Looking for SEO Expert who actually ..."
+  },
+  {
    "id": "59820342099c896e",
    "source": "Google Alert 1",
    "kind": "social",
