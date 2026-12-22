@@ -1,6 +1,55 @@
 {
  "leads": [
   {
+   "id": "cc9ac1ee61a09533",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Allweb3jobs by Crypto Vazima on X: \" Debut Infotech is hiring a Senior Content Writer",
+   "url": "https://x.com/crypto_vazima/status/2135402612799197487",
+   "author": "",
+   "posted": "2026-12-22T16:43:53+00:00",
+   "score": 80,
+   "keywords": [
+    "answer engine",
+    "generative engine"
+   ],
+   "found": "2026-12-22T23:29:43.092791+00:00",
+   "ai_reason": "Hiring a specialist for Answer Engine Optimization and Generative Engine Optimization (AEO/GEO).",
+   "snippet": "Debut Infotech is hiring a Senior Content Writer – Emerging Tech & Answer Engine Optimization / Generative Engine Optimization Specialist !"
+  },
+  {
+   "id": "3ad865abfbf48879",
+   "source": "Google Alert 3",
+   "kind": "social",
+   "title": "WordPress developer needed for website updates in Canberra - Facebook",
+   "url": "https://www.facebook.com/groups/951618864874073/posts/29722700997339143/",
+   "author": "",
+   "posted": "2026-12-22T11:28:27+00:00",
+   "score": 88,
+   "keywords": [
+    "wordpress developer"
+   ],
+   "found": "2026-12-22T23:29:43.092791+00:00",
+   "ai_reason": "Client is actively seeking to hire a WordPress developer for website updates.",
+   "snippet": "I can do basic alterations with it but I need someone for the big jobs or who is willing to teach. ... Hello, Looking for a WordPress developer to ..."
+  },
+  {
+   "id": "7653bf0c6eb4710c",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "MarHire SARL contratando SEO / AEO / GEO Specialist (Marrocos) - Glassdoor",
+   "url": "https://www.glassdoor.com.br/job-listing/seo-aeo-geo-specialist-marhire-sarl-JV_KO0,22_KE23,35.htm?jl=1010319478247",
+   "author": "",
+   "posted": "2026-12-22T02:29:03+00:00",
+   "score": 82,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-22T23:29:43.092791+00:00",
+   "ai_reason": "Job posting seeking an experienced SEO, AEO, and GEO specialist.",
+   "snippet": "We are looking for an experienced SEO / AEO / GEO Manager to lead our organic growth strategy, manage our SEO and content teams, develop scalable ..."
+  },
+  {
    "id": "2b2d4fb621b3fcc0",
    "source": "Google Alert 1",
    "kind": "social",
