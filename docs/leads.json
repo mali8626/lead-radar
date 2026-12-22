@@ -1,6 +1,88 @@
 {
  "leads": [
   {
+   "id": "2b2d4fb621b3fcc0",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "AI-Driven SEO, AEO & GEO Specialist at ibrism Technologies - LinkedIn",
+   "url": "https://pk.linkedin.com/jobs/view/ai-driven-seo-aeo-geo-specialist-at-ibrism-technologies-4502866278",
+   "author": "",
+   "posted": "2026-12-21T07:41:46+00:00",
+   "score": 85,
+   "keywords": [
+    "aeo",
+    "answer engine",
+    "generative engine"
+   ],
+   "found": "2026-12-22T04:22:00.386300+00:00",
+   "ai_reason": "Direct job opening hiring an SEO, AEO, and GEO specialist.",
+   "snippet": "ibrism Technologies is looking for a highly experienced SEO, AEO ( Answer Engine Optimization ), and GEO ( Generative Engine Optimization ) Specialist ..."
+  },
+  {
+   "id": "6372a7cbcbf5862b",
+   "source": "Google Alert 3",
+   "kind": "social",
+   "title": "Shopify SEO expert needed for USA-based leather products store - Facebook",
+   "url": "https://www.facebook.com/groups/enablersbysaqibazhar/posts/4712113425782141/",
+   "author": "",
+   "posted": "2026-12-21T17:19:30+00:00",
+   "score": 75,
+   "keywords": [
+    "seo expert"
+   ],
+   "found": "2026-12-22T04:22:00.386300+00:00",
+   "ai_reason": "Client explicitly hiring an SEO expert for their e-commerce store.",
+   "snippet": "Hiring Shopify SEO Expert ! For a USA-based leather products store (MCF ... I need a SEO expert for my Shopify store Store location ( UK, USA ..."
+  },
+  {
+   "id": "d8472ff1959427aa",
+   "source": "Google Alert 4",
+   "kind": "social",
+   "title": "Saheli Saha's Post - LinkedIn",
+   "url": "https://www.linkedin.com/posts/sahelisaha_weavers-web-is-hiring-organic-seo-expert-activity-7540687381893439489-wRJl",
+   "author": "",
+   "posted": "2026-12-21T16:05:23+00:00",
+   "score": 85,
+   "keywords": [
+    "seo expert"
+   ],
+   "found": "2026-12-22T04:22:00.386300+00:00",
+   "ai_reason": "Explicit hiring post for an Organic SEO Expert matching your SEO service offerings.",
+   "snippet": "Weavers Web is Hiring : Organic SEO Expert We are looking for a skilled Organic SEO Expert with 3+ years of experience to join our team!"
+  },
+  {
+   "id": "685025f9796bc3d8",
+   "source": "We Work Remotely (Marketing)",
+   "kind": "jobboard",
+   "title": "Virtual Benefits Administrator: Brand & Digital Design Specialist",
+   "url": "https://weworkremotely.com/remote-jobs/virtual-benefits-administrator-brand-digital-design-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "author": "",
+   "posted": "2026-12-22T00:20:08+00:00",
+   "score": 50,
+   "keywords": [
+    "website redesign"
+   ],
+   "found": "2026-12-22T04:22:00.386300+00:00",
+   "ai_reason": "Hiring for digital design and website management/redesign, though primarily brand-focused.",
+   "snippet": "Headquarters: United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e5471ab-f68e-4a39-a7ad-fc7462b0f4d4 What are we looking for? Bring complex technology to life through creative design. At VBA, we're looking for a creative, detail-oriented Brand & Digital Design Specialist who combines strong visual design capabilities with the technical skills to create compelling digital and brand experiences within a B2B healthcare technology environment. As we continue to innovate and expand our healthcare solution innovation, we're evolving how we bring our "
+  },
+  {
+   "id": "af373e5b6a84395e",
+   "source": "Google Alert 2",
+   "kind": "social",
+   "title": "Sahbidina Nurarini's Post - LinkedIn",
+   "url": "https://www.linkedin.com/posts/sahbidina-nurarini_looking-for-an-seo-specialist-fully-remote-activity-7540648522719805440-TFTy",
+   "author": "",
+   "posted": "2026-12-21T16:05:51+00:00",
+   "score": 82,
+   "keywords": [
+    "seo specialist"
+   ],
+   "found": "2026-12-22T04:22:00.386300+00:00",
+   "ai_reason": "Direct hiring post seeking a remote SEO specialist for an Australian business.",
+   "snippet": "Looking for an SEO Specialist – Fully Remote Hi! I'm looking for an experienced and proactive SEO Specialist to join our Australian-based beauty ..."
+  },
+  {
    "id": "b5bb98d04bab777b",
    "source": "Google Alert 3",
    "kind": "social",
