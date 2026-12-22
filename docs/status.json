@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:51:47.103566+00:00",
+ "updated": "2026-12-22T18:22:41.234049+00:00",
  "sources": {
   "Reddit": {
    "ok": false,
@@ -16,7 +16,7 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 159
+   "count": 158
   },
   "HN threads": {
    "ok": true,
@@ -28,5 +28,5 @@
   }
  },
  "ai": true,
- "ai_waiting": 2
+ "ai_waiting": 3
 }
