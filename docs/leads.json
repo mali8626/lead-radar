@@ -1,6 +1,87 @@
 {
  "leads": [
   {
+   "id": "b42f72c22eb8f053",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Checkr is hiring : Sr. SEO & AEO Manager in Denver - Mediabistro",
+   "url": "https://www.mediabistro.com/jobs/3544322736-checkr-is-hiring-sr-seo-aeo-manager-in-denver",
+   "author": "",
+   "posted": "2026-12-24T06:03:39+00:00",
+   "score": 87,
+   "keywords": [
+    "aeo",
+    "answer engine"
+   ],
+   "found": "2026-12-25T01:55:43.764601+00:00",
+   "ai_reason": "Job listings actively hiring for SEO and AEO roles.",
+   "snippet": "Answer engine optimization and LLM workflows. Programmatic SEO and ... Robert Half is hiring : SEO/ AEO Specialist in Raleigh. Robert Half ..."
+  },
+  {
+   "id": "faecccec226be001",
+   "source": "Google Alert 4",
+   "kind": "social",
+   "title": "Fastech Digital Solutions' Post - LinkedIn",
+   "url": "https://www.linkedin.com/posts/fastechdigitalsolutions_hiring-wordpressdeveloper-webdeveloper-activity-7541239251355648000-l1zE",
+   "author": "",
+   "posted": "2026-12-23T19:45:10+00:00",
+   "score": 78,
+   "keywords": [
+    "wordpress developer"
+   ],
+   "found": "2026-12-25T01:55:43.764601+00:00",
+   "ai_reason": "Hiring post for a WordPress developer directly matching core services.",
+   "snippet": "We're Hiring : WordPress Developer (Hybrid) Fastech Digital Solutions is looking for a skilled, detail-oriented and proactive WordPress ..."
+  },
+  {
+   "id": "56130ee5e13cf770",
+   "source": "We Work Remotely (Marketing)",
+   "kind": "jobboard",
+   "title": "Virtasant: Growth Engineer - SEO, SEM & AI Search",
+   "url": "https://weworkremotely.com/remote-jobs/virtasant-growth-engineer-seo-sem-ai-search?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "author": "",
+   "posted": "2026-12-23T13:03:06+00:00",
+   "score": 83,
+   "keywords": [
+    "generative engine"
+   ],
+   "found": "2026-12-25T01:55:43.764601+00:00",
+   "ai_reason": "Hiring a Growth Lead/Engineer for SEO, SEM, and AI search (GEO) project.",
+   "snippet": "Headquarters: Austin, Texas Job Description Job Description Growth Engineer - SEO, SEM & AI Search 3-Month Project | Potential to Convert to Full-Time | Remote in North America / Europe About Virtasant Virtasant is a global cloud technology and services company helping organizations build, modernize, and optimize their cloud, data, and AI environments. We work with companies on complex technology initiatives spanning cloud infrastructure, engineering, data, AI, and cost optimization. The Role We’re looking for a hands-on Growth Lead to own and execute Virtasant’s search-driven growth strategy "
+  },
+  {
+   "id": "f289ab642e220467",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Search Engine Specialist (SEO, GEO & AEO ) at Virtual Nation Decembe… | Mabumbe",
+   "url": "https://jobs.mabumbe.com/jobs/search-engine-specialist-seo-geo-aeo-at-virtual-nation-december-2026-333cb0/",
+   "author": "",
+   "posted": "2026-12-24T21:23:04+00:00",
+   "score": 78,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-25T01:55:43.764601+00:00",
+   "ai_reason": "Job posting seeking a Search Engine Specialist covering SEO, GEO, and AEO.",
+   "snippet": "Job summary. In Nigeria, Virtual Nation is looking for a Search Engine Specialist (SEO, GEO & AEO ). Candidates with finance or accounting skills and ..."
+  },
+  {
+   "id": "47d83f11fb30b67d",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "SEO, AEO & Content Lead (Remote) - Indeed",
+   "url": "https://www.indeed.com/viewjob?jk=2690fddfbcb5fc34",
+   "author": "",
+   "posted": "2026-12-24T05:43:36+00:00",
+   "score": 82,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-25T01:55:43.764601+00:00",
+   "ai_reason": "Job posting actively hiring for an SEO and AEO lead role.",
+   "snippet": "HIRING : SEO, AEO & Content Lead (Remote). Tranchi AI is an AI platform for real estate investors, built by Munoz & Ghezlan Capital. We need one ..."
+  },
+  {
    "id": "cc9ac1ee61a09533",
    "source": "Google Alert 1",
    "kind": "social",
