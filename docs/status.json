@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:03:05.689320+00:00",
+ "updated": "2026-12-26T22:43:29.782619+00:00",
  "sources": {
   "Reddit": {
    "ok": false,
@@ -8,7 +8,7 @@
   },
   "RSS job boards": {
    "ok": true,
-   "count": 786
+   "count": 781
   },
   "RemoteOK": {
    "ok": true,
@@ -16,7 +16,7 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 155
+   "count": 162
   },
   "HN threads": {
    "ok": true,
@@ -24,9 +24,9 @@
   },
   "Google Alerts": {
    "ok": true,
-   "count": 9
+   "count": 19
   }
  },
  "ai": true,
- "ai_waiting": 5
+ "ai_waiting": 8
 }
