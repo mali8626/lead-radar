@@ -1,6 +1,87 @@
 {
  "leads": [
   {
+   "id": "d8800c10d17d5ee1",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "AI SEO Specialist - United States - Indeed.com",
+   "url": "https://www.indeed.com/viewjob?jk=259a77c737e459a0",
+   "author": "",
+   "posted": "2026-12-29T01:48:40+00:00",
+   "score": 83,
+   "keywords": [
+    "ai seo"
+   ],
+   "found": "2026-12-29T22:08:26.425892+00:00",
+   "ai_reason": "Full-time job posting hiring an AI SEO Specialist.",
+   "snippet": "AI SEO Specialist . Rythm Health. Job details. $85,000 - $110,000 a year. 401(k), Paid holidays. Full-time ... Hiring ? Visit Indeed for employers."
+  },
+  {
+   "id": "49938de6150827a5",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Voyon Technology Services Pvt Ltd hiring SEO, AEO & GEO Specialist Job in Cochin",
+   "url": "https://www.glassdoor.co.in/job-listing/jv?jl=1010365545183",
+   "author": "",
+   "posted": "2026-12-29T06:33:34+00:00",
+   "score": 88,
+   "keywords": [
+    "aeo"
+   ],
+   "found": "2026-12-29T22:08:26.425892+00:00",
+   "ai_reason": "Company hiring an SEO, AEO, and GEO Specialist.",
+   "snippet": "SEO, AEO & GEO Specialist . Cochin. ₹3L - ₹5L (Employer provided) ... Looking for something similar? We've got options. Clickthrown Digital ..."
+  },
+  {
+   "id": "f006fe200febcc32",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "AEO / SEO Specialist 1784413 - OnlineJobs.ph",
+   "url": "https://www.onlinejobs.ph/jobseekers/job/aeo-seo-specialist-1784413",
+   "author": "",
+   "posted": "2026-12-28T18:47:57+00:00",
+   "score": 90,
+   "keywords": [
+    "aeo",
+    "seo specialist"
+   ],
+   "found": "2026-12-29T22:08:26.425892+00:00",
+   "ai_reason": "Job post actively hiring an SEO, AEO, and GEO specialist.",
+   "snippet": "I'm Hiring ! ... We're looking for an SEO and AI Search Specialist to own organic growth—traditional SEO, AEO , and GEO—for a fast-growing consumer voice ..."
+  },
+  {
+   "id": "e29e9b45260c11c8",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "AI SEO Specialist at Rythm - Jobgether",
+   "url": "https://jobgether.com/offer/6b33c44029a150d735bb3e44-ai-seo-specialist",
+   "author": "",
+   "posted": "2026-12-29T15:44:23+00:00",
+   "score": 85,
+   "keywords": [
+    "ai seo"
+   ],
+   "found": "2026-12-29T22:08:26.425892+00:00",
+   "ai_reason": "Direct job opening hiring a remote AI SEO specialist.",
+   "snippet": "Rythm is hiring a remote AI SEO Specialist . Find out what is required ... WHAT WE'RE LOOKING FOR . Hands-on experience with both Searchable and ..."
+  },
+  {
+   "id": "91e7d08c31f89c2d",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "AI SEO Specialist at Rythm Health - DailyRemote",
+   "url": "https://dailyremote.com/remote-job/ai-seo-specialist-6118080",
+   "author": "",
+   "posted": "2026-12-28T20:25:56+00:00",
+   "score": 85,
+   "keywords": [
+    "ai seo"
+   ],
+   "found": "2026-12-29T22:08:26.425892+00:00",
+   "ai_reason": "Job posting actively hiring for a remote AI SEO Specialist.",
+   "snippet": "Rythm Health is hiring for remote AI SEO Specialist . Rythm Health. AI SEO ... WHAT WE'RE LOOKING FOR . Hands-on experience with both Searchable ..."
+  },
+  {
    "id": "b42f72c22eb8f053",
    "source": "Google Alert 1",
    "kind": "social",
