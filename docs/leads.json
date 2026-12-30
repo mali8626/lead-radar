@@ -1,6 +1,22 @@
 {
  "leads": [
   {
+   "id": "b92524e642aac362",
+   "source": "Google Alert 1",
+   "kind": "social",
+   "title": "Hiring - AI SEO Specialist - Remote - Indeed.com",
+   "url": "https://ca.indeed.com/viewjob?jk=ee2f677de3eb9a8c",
+   "author": "",
+   "posted": "2026-12-29T17:28:07+00:00",
+   "score": 93,
+   "keywords": [
+    "ai seo"
+   ],
+   "found": "2026-12-30T09:57:19.819372+00:00",
+   "ai_reason": "Job posting hiring an AI SEO specialist, directly matching SEO and AI-search offerings.",
+   "snippet": "Hiring - AI SEO Specialist . Beacon Children's Centre. Job details. $23 ... We are looking for an AI SEO Specialist who can leverage AI tools and ..."
+  },
+  {
    "id": "d8800c10d17d5ee1",
    "source": "Google Alert 1",
    "kind": "social",
